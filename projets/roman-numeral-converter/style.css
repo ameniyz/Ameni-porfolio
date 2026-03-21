@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif; /* ou Poppins si tu préfères */
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5e6 0%, #f8d7da 50%, #e0bbe4 100%);
+  color: #4a4a4a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 20px 50px rgba(224, 187, 228, 0.25);
+  text-align: center;
+  border: 1px solid rgba(224, 187, 228, 0.3);
+}
+
+/* Titres */
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  color: #d7a9e3; /* violet pastel */
+  margin-bottom: 1.2rem;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 1.4rem;
+  color: #777;
+  margin-bottom: 1.8rem;
+  font-weight: 400;
+}
+
+input#number {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  font-size: 1.3rem;
+  border: 2px solid #e0bbe4;
+  border-radius: 16px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: rgba(255, 245, 230, 0.6);
+}
+
+input#number:focus {
+  outline: none;
+  border-color: #d7a9e3;
+  box-shadow: 0 0 0 4px rgba(215, 169, 227, 0.2);
+}
+
+button#convert-btn {
+  background: linear-gradient(135deg, #d7a9e3, #c5a0d8);
+  color: white;
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 8px 20px rgba(215, 169, 227, 0.3);
+}
+
+button#convert-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(215, 169, 227, 0.4);
+  background: linear-gradient(135deg, #c5a0d8, #b38fd1);
+}
+
+#output {
+  margin-top: 2.5rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #d7a9e3;
+  min-height: 80px;
+  word-break: break-all;
+  padding: 1rem;
+  background: rgba(224, 187, 228, 0.15);
+  border-radius: 16px;
+  border: 1px dashed #e0bbe4;
+  transition: all 0.4s;
+}
+
+#output:empty {
+  opacity: 0;
+}
+
+#output {
+  color: #e07a9f;
+  font-size: 1.3rem;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 2rem 1.5rem;
+  }
+  h1 {
+    font-size: 2.3rem;
+  }
+  #output {
+    font-size: 2rem;
+  }
+}

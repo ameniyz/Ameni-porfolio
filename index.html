@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ameni • Etudiante en Science informatique</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <h1>Ameni</h1>
+      <ul>
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Salut, je suis Ameni</h2>
+      <p>Etudiante en Science informatique passionnée par le beau & le clean code</p>
+      <a href="#projects" class="btn">Voir mes créations →</a>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="about">
+    <div class="container">
+      <h2>À propos de moi</h2>
+      <div class="about-content">
+        <img src="amani-profile.jpg.png" alt="Ameni" class="profile-pic">
+        <p>Actuellement en 1ere année à l'ISAMM, je construis mes compétences en HTML, CSS (et bientôt JS !) à travers des projets perso et scolaires.</p>
+      </div>
+    </div>
+  </section>
+  <section class="timeline-section py-5" id="formation">
+    <div class="container">
+      <h2 class="text-center mb-5" style="color: #6a4c93;">Mon Parcours Académique</h2>
+      
+      <div class="timeline">
+        <!-- Ligne verticale centrale -->
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <div class="timeline-date">2025 – en cours</div>
+            <h3>Licence en Sciences Informatiques</h3>
+            <p>Admise suite au concours de réorientation Mars 2025<br>
+            Spécialisation en cours: Science Info<br>
+            Institut Supérieur des Arts Multimédia de la Mannouba</p>
+            <span class="timeline-badge">Actuel</span>
+          </div>
+        </div>
+
+        <!-- Item 2 : Licence TIC -->
+        <div class="timeline-item right">
+          <div class="timeline-content">
+            <div class="timeline-date">2024 – 2025</div>
+            <h3>Licence en Technologies de l’Information et de la Communication (TIC)</h3>
+            <p>Parcours : Communication et Systèmes Embarqués<br>
+            Facculté des sciences Bizerte, Tunisie</p>
+          </div>
+        </div>
+
+        <!-- Item 3 : Bac Math -->
+        <div class="timeline-item left">
+          <div class="timeline-content">
+            <div class="timeline-date">2024</div>
+            <h3>Baccalauréat Mathématiques</h3>
+            <p>Mention assez bien<br>
+            Lycée L'Aouina, Tunisie</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="competences" class="py-5" style="background: #f9f7fd;">
+    <div class="container">
+      <h2 class="text-center mb-5" style="color: #6a4c93;">Mes Compétences Techniques</h2>
+      
+      <div class="skills-grid">
+        
+        <!-- HTML5 -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-icon">
+          <p>HTML5</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 80%; background: linear-gradient(90deg, #e34c26, #f06529);"></div>
+          </div>
+        </div>
+        
+        <!-- CSS -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="skill-icon">
+          <p>CSS</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 70%; background: linear-gradient(90deg, #264de4, #2965f1);"></div>
+          </div>
+        </div>
+        
+        <!-- JavaScript -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="skill-icon">
+          <p>JavaScript</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 30%; background: linear-gradient(90deg, #f0db4f, #f7df1e);"></div>
+          </div>
+        </div>
+        
+        <!-- Python -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-icon">
+          <p>Python</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 50%; background: linear-gradient(90deg, #306998, #4b8bbe);"></div>
+          </div>
+        </div>
+        
+        <!-- C -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="Langage C" class="skill-icon">
+          <p>Langage C</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 50%; background: linear-gradient(90deg, #a8b9e0, #6584c2);"></div>
+          </div>
+        </div>
+        
+        <!-- Linux -->
+        <div class="skill-card">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" class="skill-icon">
+          <p>Linux/Unix</p>
+          <div class="progress-bar">
+            <div class="progress" style="width: 20%; background: linear-gradient(90deg, #fbbc05, #4285f4);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2>Mes projets</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="images/roman-screenshot.jpg" alt="Roman Numeral Converter">
+          <div class="project-info">
+            <h3>Roman Numeral Converter</h3>
+            <p>Petit outil qui convertit un nombre arabe (1-3999) en chiffres romains. Design pastel soft, glassy effect et hover subtil.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <a href="projets/roman-numeral-converter/index.html" class="btn-project" target="_blank">Voir le projet</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Discutons !</h2>
+      <form>
+        <!-- Inputs simples : nom, email, message -->
+      </form>
+      <div class="socials">
+        <!-- Icônes GitHub, LinkedIn, etc. (font awesome ou images) -->
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Amani – Made with ❤️ in Tunis</p>
+  </footer>
+
+</body>
+</html>
